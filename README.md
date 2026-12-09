@@ -2,6 +2,8 @@
 
 # Proof of Ambition
 
+### Your prompts should be delusional, ambitious and provable.
+
 **Outrageous targets. Hard invariants. External proof.**
 
 A Claude Code skill that turns a timid ask into its most ambitious
