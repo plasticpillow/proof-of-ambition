@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: depth-spanish-analysis
+expected_outcome: |
+  Picks Depth as the dominant lever, names the specific field, expert moves, raw event-level data instead of dashboards, and named methods, then returns one copyable Spanish prompt with an external check and pass/fail criteria, without executing anything.

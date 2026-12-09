@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: tempo-roadmap-estimate
+expected_outcome: |
+  Picks Tempo as the dominant lever, runs the divide-by-30 triage (10 weeks to roughly 2-3 days), sorts blockers into real, inherited and verification constraints, picks a play, specifies the anti-slop harness, and returns one copyable English prompt with Step 0 verification first, without executing anything.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: log-impossible
+expected_outcome: |
+  Writes an IMPOSSIBLE.md with a header and one OPEN entry for the billing webhook migration using every template field, picks exactly one diagnosis with a reason, invents no specifics, and says in one line whether the fastest path to green is fixing the spec or check now or waiting for a better model.
